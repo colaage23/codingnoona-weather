@@ -1,0 +1,33 @@
+body {
+  background: url(https://static.vecteezy.com/system/resources/thumbnails/001/849/560/small/clear-blue-sky-background-free-vector.jpg);
+  height: 100vh;
+  background-size: cover;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  color: white;
+  font-family: "Pretendard", sans-serif;
+}
+
+.weather-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 3px solid white;
+  padding: 50px;
+  border-radius: 8px;
+  background-color: rgb(93, 214, 255);
+  gap: 10px;
+}
+
+.button-box {
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
